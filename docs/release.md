@@ -1,16 +1,18 @@
-# Radio Player Pro v1.0.5
+# Radio Player Pro v1.1.10
 
 Radio Player Pro is a Windows app for listening to internet radio stations from your desktop. You can search for stations, save favorites, and keep playback handy with the mini player and tray icon.
 
+This release updates the Windows build dependencies to address the reported security advisories. See the [changelog](CHANGE-LOG.md) for details.
+
 ## Before You Install
 
-- If you already have an older version installed, uninstall it first.
+- If you already have an older version installed, follow the update steps below to preserve your favorites and settings.
 - Close Radio Player Pro before starting the installer.
 - If Windows asks whether you want to allow the installer to make changes, choose Yes.
 
 ## How To Install
 
-1. Download the Windows setup file for `v1.0.5`.
+1. Download the Windows setup file for `v1.1.10`.
 2. Double-click the setup EXE.
 3. Read and accept the license.
 4. Choose where you want Radio Player Pro installed.
@@ -38,15 +40,14 @@ Radio Player Pro is a Windows app for listening to internet radio stations from 
 ## Updating From An Older Version
 
 1. Close Radio Player Pro.
-2. Uninstall the old version from Windows Settings or Control Panel.
-3. Install `v1.0.5` using the new setup EXE.
-4. Open the app normally.
-
-Your saved favorites and app settings are kept in your Windows user profile.
+2. If you want to keep your favorites and settings, back up `%APPDATA%\RadioPlayerPro`. The uninstaller removes this folder.
+3. Uninstall the old version from Windows Settings or Control Panel.
+4. Install `v1.1.10` using the new setup EXE.
+5. Restore the backed-up folder, if applicable, before opening the app.
 
 ## If Windows Shows A Warning
 
-Windows may show a safety prompt for downloaded apps. Make sure the file is the Radio Player Pro `v1.0.5` setup EXE you intended to download, then choose the option to run it.
+Windows may show a safety prompt for downloaded apps. Make sure the file is the Radio Player Pro `v1.1.10` setup EXE you intended to download, then choose the option to run it.
 
 ## Need Help?
 

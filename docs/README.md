@@ -1,6 +1,6 @@
 # Radio Player Pro
 
-Version: 1.0.5
+Version: 1.1.10
 
 Radio Player Pro is a Windows desktop app for browsing, searching, and listening to internet radio stations.
 
@@ -17,7 +17,7 @@ Radio Player Pro is a Windows desktop app for browsing, searching, and listening
 ## Install
 
 1. Download the Windows setup EXE for the latest version.
-2. If you already have Radio Player Pro installed, uninstall the old version first.
+2. If you already have Radio Player Pro installed, follow the update steps below.
 3. Double-click the setup EXE.
 4. Accept the license.
 5. Choose the install folder.
@@ -27,11 +27,10 @@ Radio Player Pro is a Windows desktop app for browsing, searching, and listening
 ## Update
 
 1. Close Radio Player Pro.
-2. Uninstall the old version.
-3. Run the new `v1.0.5` setup EXE.
-4. Open the app normally.
-
-Your favorites and app settings are saved in your Windows user profile and should still be available after updating.
+2. If you want to keep your favorites and settings, back up `%APPDATA%\RadioPlayerPro`. The uninstaller removes this folder.
+3. Uninstall the old version.
+4. Run the new `v1.1.10` setup EXE.
+5. Restore the backed-up folder, if applicable, before opening the app.
 
 ## Basic Use
 

@@ -1,3 +1,8 @@
+## v1.1.10
+
+- Updated the Electron packaging dependencies to address the reported `glob`, `minimatch`, and `tar` security advisories.
+- Updated `@electron/asar` to 4.3.4, `glob` to 15.0.0, `minimatch` to 11.0.10, and `tar` to 8.1.3.
+
 ## v1.0.5
 - Updated the Windows release documentation for `v1.0.5`.
 - Patched transitive build dependency vulnerabilities reported by `npm audit`.
